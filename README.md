@@ -58,4 +58,4 @@ Five-fold cross-validation and simple baseline models are also used to provide a
 case_study_in_data_science-1/
 │
 ├── README.md
-└── COSC2669_Individual_Task_1.ipynb
+└── case_study_assignment.ipynb
